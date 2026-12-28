@@ -2,9 +2,9 @@
 
 ExInventory es una aplicación de escritorio desarrollada en Python orientada a la administración de inventarios, productos, servicios y generación de documentos comerciales.
 
-La aplicación permite gestionar información de manera organizada mediante una interfaz gráfica desarrollada con Tkinter y una arquitectura modular que integra backend y frontend separados.
+La aplicación permite gestionar información de manera organizada mediante una interfaz gráfica desarrollada con Tkinter y una arquitectura monolitica-modular que integra backend y frontend.
 
-El proyecto está diseñado para funcionar en múltiples plataformas, incluyendo Windows, Linux y macOS.
+El proyecto está diseñado para funcionar en múltiples plataformas (en desarrollo), incluyendo Windows, Linux y macOS.
 
 ---
 
@@ -12,12 +12,11 @@ El proyecto está diseñado para funcionar en múltiples plataformas, incluyendo
 
 - Gestión de productos y servicios.
 - Administración de inventario.
-- Registro y control de productos, platillos o servicios.
+- Registro y control de productos, platillos (orientado a restaurantes) o servicios.
 - Generación de facturas y cotizaciones en PDF.
 - Almacenamiento de imágenes de productos y servicios.
-- Arquitectura modular escalable.
 - Integración con base de datos MongoDB Compass.
-- Interfaz gráfica amigable desarrollada en Tkinter.
+- Interfaz gráfica desarrollada en Tkinter.
 
 ---
 
